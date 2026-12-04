@@ -26,3 +26,4 @@ jobs:
         run: |
           px4-sitl-toolkit validate examples/head-on-2uav.json
           px4-sitl-toolkit validate examples/grid-2x3.json
+          px4-sitl-toolkit validate examples/crossing-2uav.json
